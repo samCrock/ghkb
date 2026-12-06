@@ -1,0 +1,12 @@
+[
+  {"q": "which repo renders video from HTML?", "expected": ["heygen-com/hyperframes"]},
+  {"q": "tool to port PS5 executables so they run on Linux", "expected": ["boykopovar/AnyPS5"]},
+  {"q": "persistent memory that carries context across coding agent sessions", "expected": ["thedotmack/claude-mem"]},
+  {"q": "framework for end-to-end testing of web and mobile apps", "expected": ["tester-army/e2e"]},
+  {"q": "raddebugger", "expected": ["EpicGames/raddebugger"]},
+  {"q": "let an agent create mechanical CAD models from a text description", "expected": ["earthtojake/text-to-cad"]},
+  {"q": "which repo ships 44 diagram types as self-contained HTML and SVG?", "expected": ["cathrynlavery/diagram-design"]},
+  {"q": "build mobile and desktop apps from one Dart codebase", "expected": ["flutter/flutter"]},
+  {"q": "mattpocock/skills", "expected": ["mattpocock/skills"]},
+  {"q": "plugin ufficiali per l'editor Cursor", "expected": ["cursor/plugins"]}
+]

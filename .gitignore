@@ -1,0 +1,20 @@
+# dependencies and tooling
+node_modules/
+__pycache__/
+.ruff_cache/
+.claude/settings.local.json
+.venv*/
+.pytest_cache/
+.coverage
+
+# the knowledge base and everything the sync derives from other people's repositories
+kb/
+kb.v1.bak/
+kb-demo/
+images/
+status.json
+sync.lock
+*.log
+
+# executor ledger
+.superpowers/

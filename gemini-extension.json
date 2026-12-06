@@ -1,0 +1,6 @@
+{
+  "name": "ghkb",
+  "version": "1.0.0",
+  "description": "Query the local GitHub-trending knowledge base (ghkb MCP): search saved repos, read READMEs, list by rank and star gain, check freshness.",
+  "contextFileName": "GEMINI.md"
+}

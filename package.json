@@ -1,0 +1,10 @@
+{
+  "name": "ghkb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A knowledge base of trending GitHub repositories: weekly sync, local viewer, chat with citations",
+  "scripts": {
+    "test": "node --test viewer-logic.test.mjs"
+  },
+  "license": "MIT"
+}

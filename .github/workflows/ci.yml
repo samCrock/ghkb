@@ -1,0 +1,23 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    # Windows: the project is developed there, and some tests cover Windows behaviour (UNC paths, file locking)
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-kb.txt
+      # ruff is pinned: newer releases change the default rule set and flag about a hundred places in code that passes on this one
+      - run: python -m pip install -r requirements-kb.txt pytest ruff==0.15.21
+      - run: python -m ruff check .
+      - run: python -m pytest -q  # live tests stay skipped: they need GHKB_LIVE_TESTS=1
+      - run: npm test

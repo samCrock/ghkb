@@ -1,0 +1,16 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "ghkb",
+  "description": "Query the local GitHub-trending knowledge base (ghkb MCP): search saved repos, read READMEs, list by rank and star gain, check freshness.",
+  "owner": {
+    "name": "samCrock"
+  },
+  "plugins": [
+    {
+      "name": "ghkb",
+      "description": "Query the local GitHub-trending knowledge base (ghkb MCP): search saved repos, read READMEs, list by rank and star gain, check freshness.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+name: plugin loads in Claude Code
+on:
+  pull_request:
+    paths: [.claude-plugin/**, hooks/**, skills/**]
+  push:
+    branches: [main]
+jobs:
+  load:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install -g @anthropic-ai/claude-code
+      - run: |
+          export CLAUDE_CONFIG_DIR="$RUNNER_TEMP/scratch"; mkdir -p "$CLAUDE_CONFIG_DIR"
+          claude plugin marketplace add "$GITHUB_WORKSPACE"
+          claude plugin install ghkb@ghkb
+          claude plugin list | tee out.txt
+          grep -q "enabled" out.txt

@@ -1,0 +1,7 @@
+interface:
+  display_name: "GHKB"
+  short_description: "Search and browse your local GitHub-trending knowledge base"
+  default_prompt: "Use $ghkb to answer from the ghkb MCP tools."
+
+policy:
+  allow_implicit_invocation: true

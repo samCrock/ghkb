@@ -1,0 +1,21 @@
+{
+  "name": "ghkb",
+  "interface": {
+    "displayName": "GHKB"
+  },
+  "plugins": [
+    {
+      "name": "ghkb",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/samCrock/ghkb.git",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

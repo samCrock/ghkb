@@ -1,0 +1,12 @@
+name: mirror in sync
+on:
+  pull_request:
+    paths: [skills/**, .cursor/**, scripts/sync.mjs]
+  push:
+    branches: [main]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/sync.mjs --check

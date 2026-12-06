@@ -1,0 +1,12 @@
+[project]
+name = "ghkb"
+version = "1.0.0"
+description = "A local knowledge base of trending GitHub repositories: weekly sync, search, viewer and MCP server"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"  # server.py runs asyncio with loop_factory, new in 3.12
+# dependencies stay pinned in requirements-kb.txt, which is how the project is installed
+
+[tool.setuptools]
+packages = ["ghkb"]

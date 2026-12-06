@@ -1,0 +1,31 @@
+# The project's one Python environment (the sync, the server and the tests all run in it); no torch, embeddings run on the CPU:
+#   python -m venv .venv-kb
+#   .venv-kb/Scripts/python -m pip install -r requirements-kb.txt
+# Run the suite with .venv-kb/Scripts/python -m pytest. The first embedding downloads the model's ONNX export (about 465 MB).
+chromadb==1.0.12
+# the embedder (ghkb/embed.py); chromadb already depends on the first two
+onnxruntime==1.20.1
+tokenizers==0.22.2
+huggingface_hub==0.36.2
+numpy==2.4.6
+# chromadb 1.0.12 calls posthog's old positional capture(); posthog>=6 breaks it and prints an error on every call
+posthog==5.4.0
+# the global opentelemetry set is mismatched (chromadb cannot import); these are upgraded together
+opentelemetry-api==1.45.1
+opentelemetry-sdk==1.45.1
+opentelemetry-proto==1.45.1
+opentelemetry-semantic-conventions==0.66b1
+opentelemetry-exporter-otlp-proto-common==1.45.1
+opentelemetry-exporter-otlp-proto-grpc==1.45.1
+opentelemetry-exporter-otlp-proto-http==1.45.1
+# local server (KB-3); verified together with the pins above
+fastapi==0.115.9
+starlette==0.45.3
+uvicorn==0.44.0
+# HTTP client of the sync (GitHub API, trending page, images) and the test client of the server
+httpx==0.28.1
+# README rendering (the repository dialog): CommonMark with tables, to a sanitized tree
+markdown-it-py==3.0.0
+mdurl==0.1.2
+# MCP server mounted at /mcp (ghkb/mcp_tools.py): the 1.x API (FastMCP); the 2.x SDK renames the class
+mcp==1.26.0
